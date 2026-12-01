@@ -1,3 +1,5 @@
+![MuseAiBot header](docs/header.png)
+
 # FED FDLE Ft MuseAi
 
 A plain-language daily checker that compares one chosen area’s FDLE export with yesterday’s saved list and reports only genuinely new identifiers.
