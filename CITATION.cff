@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use FED-FDLE-Ft-MuseAi, please cite it as below."
+type: software
+title: FED-FDLE-Ft-MuseAi
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "FED FDLE Ft MuseAi - a plain-language daily checker that compares one area's FDLE export with yesterday's saved list and reports only genuinely new identifiers."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/FED-FDLE-Ft-MuseAi"
+url: "https://museaibot.github.io/FED-FDLE-Ft-MuseAi/"
+license: MIT
+keywords:
+  - checker
+  - florida
+  - muse-ai
+  - fdle
+  - museai
+  - museaiagent
+  - museaiagentic
+  - museaiagents

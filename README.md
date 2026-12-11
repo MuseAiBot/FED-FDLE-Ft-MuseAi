@@ -1,6 +1,8 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=FED-FDLE-Ft-MuseAi&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="FED-FDLE-Ft-MuseAi banner" />
 # FED-FDLE-Ft-MuseAi
+
+![FED-FDLE-Ft-MuseAi](assets/hero.svg)
 > FED FDLE Ft MuseAi - a plain-language daily checker that compares one area's FDLE export with yesterday's saved list and reports only genuinely new identifiers.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
