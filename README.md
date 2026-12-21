@@ -2,7 +2,7 @@
 
 # FED-FDLE-Ft-MuseAi
 
-![FED-FDLE-Ft-MuseAi](assets/hero.svg)
+
 > FED FDLE Ft MuseAi - a plain-language daily checker that compares one area's FDLE export with yesterday's saved list and reports only genuinely new identifiers.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
